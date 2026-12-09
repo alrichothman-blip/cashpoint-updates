@@ -1,4 +1,4 @@
 {
-  "payload": "{\"bundleVersion\":1795425145,\"publishedAt\":\"2026-11-23T09:12:32.967Z\",\"minAppVersionCode\":2,\"notes\":\"Premier lancement : guide pour changer le code secret après les autorisations\",\"bundle\":{\"url\":\"bundle-1795425145.bin\",\"sha256\":\"4203515f9ea31b1e6c94f552d7ca748cad3d66f64a51cb84578023b785c80691\",\"size\":1248168},\"apk\":{\"versionCode\":4,\"versionName\":\"1.2.0\",\"url\":\"gplus.apk\",\"sha256\":\"f9618a4133e061bd56691b728bf8a40004c1e29def0469d97ea19614a5789cbd\",\"size\":52981358}}",
-  "signature": "vR6WLlYnyPdpaT1oyiBDeJ4YUEXlXyHB23LyWEayUVnFco9fwMDrLOB479mJ3IMPmMM+Py3z+ATkieE3y3WdmA=="
+  "payload": "{\"bundleVersion\":1796799222,\"publishedAt\":\"2026-12-09T06:53:53.460Z\",\"minAppVersionCode\":2,\"notes\":\"Reglages distants du superadmin : codes USSD et adresse du serveur\",\"bundle\":{\"url\":\"bundle-1796799222.bin\",\"sha256\":\"1d4872350dfbfc0c7ce04051923fcdbbaebb862af439e4d895b9c34f04ed13e6\",\"size\":1257756},\"apk\":{\"versionCode\":4,\"versionName\":\"1.2.0\",\"url\":\"gplus.apk\",\"sha256\":\"f9618a4133e061bd56691b728bf8a40004c1e29def0469d97ea19614a5789cbd\",\"size\":52981358}}",
+  "signature": "xX6mYiYzCL8afkkCEroGwInPuNFBgA4NXxd5TqHusVIzwn87sXFsL/SUAVCDnDudTu7wvX5f9NeiucL5IyThvg=="
 }
