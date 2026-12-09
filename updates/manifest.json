@@ -1,4 +1,4 @@
 {
-  "payload": "{\"bundleVersion\":1796799222,\"publishedAt\":\"2026-12-09T06:53:53.460Z\",\"minAppVersionCode\":2,\"notes\":\"Reglages distants du superadmin : codes USSD et adresse du serveur\",\"bundle\":{\"url\":\"bundle-1796799222.bin\",\"sha256\":\"1d4872350dfbfc0c7ce04051923fcdbbaebb862af439e4d895b9c34f04ed13e6\",\"size\":1257756},\"apk\":{\"versionCode\":4,\"versionName\":\"1.2.0\",\"url\":\"gplus.apk\",\"sha256\":\"f9618a4133e061bd56691b728bf8a40004c1e29def0469d97ea19614a5789cbd\",\"size\":52981358}}",
-  "signature": "xX6mYiYzCL8afkkCEroGwInPuNFBgA4NXxd5TqHusVIzwn87sXFsL/SUAVCDnDudTu7wvX5f9NeiucL5IyThvg=="
+  "payload": "{\"bundleVersion\":1796800221,\"publishedAt\":\"2026-12-09T07:10:32.791Z\",\"minAppVersionCode\":2,\"notes\":\"Reglages distants : changement d'adresse du serveur disponible directement\",\"bundle\":{\"url\":\"bundle-1796800221.bin\",\"sha256\":\"493ef8aa1465b57c3038ced4a56c613f2d253863d794ddabf2f3afee4d70ae36\",\"size\":1257794},\"apk\":{\"versionCode\":4,\"versionName\":\"1.2.0\",\"url\":\"gplus.apk\",\"sha256\":\"f9618a4133e061bd56691b728bf8a40004c1e29def0469d97ea19614a5789cbd\",\"size\":52981358}}",
+  "signature": "WETyfP0fHJ9ZFWBtsn1xEzkOlEzwZigLoZPxdx4LbsvJFT2dEeJcoaMslFewrjzQKqZW092itLSyIqUq7v1mLg=="
 }
