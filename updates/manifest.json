@@ -1,4 +1,4 @@
 {
-  "payload": "{\"bundleVersion\":1796800221,\"publishedAt\":\"2026-12-09T07:10:32.791Z\",\"minAppVersionCode\":2,\"notes\":\"Reglages distants : changement d'adresse du serveur disponible directement\",\"bundle\":{\"url\":\"bundle-1796800221.bin\",\"sha256\":\"493ef8aa1465b57c3038ced4a56c613f2d253863d794ddabf2f3afee4d70ae36\",\"size\":1257794},\"apk\":{\"versionCode\":4,\"versionName\":\"1.2.0\",\"url\":\"gplus.apk\",\"sha256\":\"f9618a4133e061bd56691b728bf8a40004c1e29def0469d97ea19614a5789cbd\",\"size\":52981358}}",
-  "signature": "WETyfP0fHJ9ZFWBtsn1xEzkOlEzwZigLoZPxdx4LbsvJFT2dEeJcoaMslFewrjzQKqZW092itLSyIqUq7v1mLg=="
+  "payload": "{\"bundleVersion\":1796806552,\"publishedAt\":\"2026-12-09T08:56:03.619Z\",\"minAppVersionCode\":2,\"notes\":\"Espace superadmin : nouveau style (onglets, sections, barre d'enregistrement)\",\"bundle\":{\"url\":\"bundle-1796806552.bin\",\"sha256\":\"146d560677f5f2231501bf1194c368ea534bb571c378579af8c3a84681e3c8c5\",\"size\":1258213},\"apk\":{\"versionCode\":4,\"versionName\":\"1.2.0\",\"url\":\"gplus.apk\",\"sha256\":\"f9618a4133e061bd56691b728bf8a40004c1e29def0469d97ea19614a5789cbd\",\"size\":52981358}}",
+  "signature": "QvOLXrhsAryKYggyofUEChR2dWQZDC6B+c7SCyu9u/1FjfzpbYXVtBoit9hUUq54yONS6WdXr1YNjQv+CrbcOw=="
 }
